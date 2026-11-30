@@ -1,4 +1,4 @@
-# MNCTech Software
+# MNC Tech Software
 
 Consultoria em engenharia de software especializada no desenvolvimento de produtos digitais sob medida, arquitetura de sistemas e soluções escaláveis em nuvem.
 
